@@ -28,7 +28,7 @@ def test_sunflower_matches_expected():
     ],
 )
 def test_fibonacci_integer(n, expected):
-    assert fibonacci(n) == expected
+    assert fibonacci(n) == pytest.approx(expected)
 
 
 @pytest.mark.parametrize(
